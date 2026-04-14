@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MindMate AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left-panel glass">
+        <h2>Emotion AI</h2>
+        <video id="webcam" autoplay></video>
+        <div id="emotion-label">Emotion: Neutral</div>
+        <button onclick="deleteChat()">🗑 Delete</button>
+    </div>
+
+    <div class="chat-area glass">
+        <div id="chat-box"></div>
+
+        <div class="input-box">
+            <input type="text" id="user-input" placeholder="Type message...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <div class="right-panel glass">
+        <h3>Emotion Insights</h3>
+        <p id="current-emotion">Current: Neutral</p>
+        <p id="confidence">Confidence: 100%</p>
+        <p id="trend">Mood: Stable</p>
+    </div>
+
+</div>
+
+<button class="mic-btn" onclick="startVoice()">🎤</button>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

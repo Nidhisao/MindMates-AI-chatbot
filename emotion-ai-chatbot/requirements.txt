@@ -1,0 +1,6 @@
+flask
+flask-socketio
+textblob
+opencv-python
+numpy
+requests

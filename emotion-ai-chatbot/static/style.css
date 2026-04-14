@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: #0f172a;
+    color: white;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Glass effect */
+.glass {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(20px);
+    border-radius: 15px;
+    margin: 10px;
+    padding: 15px;
+}
+
+/* LEFT */
+.left-panel {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+video {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* CENTER */
+.chat-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+#chat-box {
+    flex: 1;
+    overflow-y: auto;
+    padding: 10px;
+}
+
+/* Messages */
+.message {
+    margin: 10px;
+    padding: 12px;
+    border-radius: 15px;
+    max-width: 60%;
+    animation: fadeIn 0.3s ease;
+}
+
+.user {
+    background: linear-gradient(45deg, #22c55e, #4ade80);
+    align-self: flex-end;
+}
+
+.bot {
+    background: rgba(255,255,255,0.1);
+    align-self: flex-start;
+}
+
+/* Input */
+.input-box {
+    display: flex;
+    padding: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+/* RIGHT */
+.right-panel {
+    width: 20%;
+}
+
+/* Floating mic */
+.mic-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: linear-gradient(45deg, purple, cyan);
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    font-size: 22px;
+    color: white;
+    box-shadow: 0 0 20px cyan;
+    cursor: pointer;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1;}
+}
